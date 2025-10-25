@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Pan Tadeusz",
+    "author": "Adam Mickiewicz",
+    "year": 1834
+  },
+  {
+    "id": 2,
+    "title": "Lalka",
+    "author": "Bolesław Prus",
+    "year": 1890
+  }
+]
